@@ -1,0 +1,1 @@
+Revalo is a social super-app MVP combining feed, clips, real-time chat, profiles, and more into a unified frontend experience. It is built with a modern TypeScript-first stack, focusing on performance, developer experience, and scalability.
