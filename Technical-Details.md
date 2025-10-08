@@ -1,0 +1,5 @@
+- **Framework:** React with TypeScript (app-directory routing).
+- **Styling:** CSS modules and/or Tailwind CSS with responsive layout.
+- **State/Data:** React Query/TanStack Query, server components where suitable.
+- **Realtime:** WebSocket/Socket.io or Next.js server actions (TBD).
+- **Storage:** Postgres/Prisma or Supabase/Firestore (TBD).
