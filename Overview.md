@@ -1,1 +1,0 @@
-Describe Revalo as a social super-app MVP combining feed, clips, real-time chat, profiles, and more into a unified frontend experience with a modern TypeScript stack. Highlight the project goal and its focus on performance and developer experience.
