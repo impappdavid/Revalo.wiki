@@ -1,0 +1,3 @@
+- **Core features:** Feed (posts, reactions, comments), Clips (short videos with previews), Chat (1-on-1 real-time messaging), Profiles (editable bio, links, activity).
+- **Platform features:** Authentication (email/password and OAuth), Notifications (in-app and push), Media uploads and CDN (TBD).
+- **Nice-to-have:** Communities/spaces, Moderation tools, Analytics.
